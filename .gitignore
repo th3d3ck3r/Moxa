@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+Moxa.app/
+Moxa-app.zip
+.DS_Store
+xcuserdata/

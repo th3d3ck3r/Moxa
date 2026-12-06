@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="Resources/AppIcon-1024.png" alt="Moxa icon" width="128" height="128">
+
 # Moxa
 
 **Your Mac, at full moxie.**
